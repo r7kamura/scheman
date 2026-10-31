@@ -1,4 +1,8 @@
 # Scheman [![Build Status](https://travis-ci.org/r7kamura/scheman.svg?branch=master)](https://travis-ci.org/r7kamura/scheman)
+
+> [!NOTE]
+> This project is archived because I no longer actively use it, and there seems to be no recent activity from other users either. If you are still using it and would like to take over maintenance, contact me somewhere.
+
 SQL schema parser.
 
 ## Usage
